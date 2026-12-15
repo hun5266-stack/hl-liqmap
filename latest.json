@@ -1,23 +1,23 @@
 {
-  "ts": "2026-12-15T11:25:20.741544+00:00",
-  "price": 45308.0,
+  "ts": "2026-12-15T12:25:20.002753+00:00",
+  "price": 45453.0,
   "mode": "full",
-  "scanned": 48041,
-  "btc_positions": 3334,
-  "long_btc": 18363.2,
-  "short_btc": 17203.56,
-  "long_n": 2118,
-  "short_n": 1216,
-  "elapsed_s": 1515,
+  "scanned": 48052,
+  "btc_positions": 3367,
+  "long_btc": 18690.15,
+  "short_btc": 17603.07,
+  "long_n": 2124,
+  "short_n": 1243,
+  "elapsed_s": 1516,
   "complete": false,
   "counts": {
-    "requested": 48041,
-    "ok_btc": 3334,
-    "ok_no_btc": 43077,
-    "failed": 1630,
-    "recovered": 7114,
-    "attempts": 92636
+    "requested": 48052,
+    "ok_btc": 3367,
+    "ok_no_btc": 43069,
+    "failed": 1616,
+    "recovered": 7081,
+    "attempts": 92613
   },
-  "started_at": "2026-12-15T11:00:05.285518+00:00",
-  "price_at": 1797333920741
+  "started_at": "2026-12-15T12:00:04.431429+00:00",
+  "price_at": 1797337520002
 }
